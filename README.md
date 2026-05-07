@@ -1,4 +1,4 @@
-# Customer Shopping Behavior Analysis
+# Customer Trends & Sales Analysis Project
 
 ## Overview
 
